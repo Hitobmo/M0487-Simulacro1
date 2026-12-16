@@ -2,7 +2,7 @@ import 'dart:io'; // Required to capture user keyboard input via stdin
 import 'package:retail_manager/src/internal.dart';
 import 'package:retail_manager/src/constants.dart';
 
-void main() { 
+void main() {
   // Initialize retail data collections
   List<Product> products = [
     Product(
@@ -375,7 +375,7 @@ void viewSalesReport(List<Order> orders, List<Customer> customers) {
     print('(No customers)');
   } else {
     for (var customer in customers) {
-      print('${customer.name}: \$${customer.phone}');
+      print('${customer.name}: \$${customer.totalSpent}');
     }
   }
 
